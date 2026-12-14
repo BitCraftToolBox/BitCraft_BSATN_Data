@@ -1,0 +1,566 @@
+{
+  "tag": "2026-12-14",
+  "generatedAt": "2026-12-14T00:35:43.347Z",
+  "tables": [
+    {
+      "name": "ability_custom_desc",
+      "rows": 8,
+      "sha256": "fcc3057f6e113dc8629232ccbcf986804162baee8debd719efc9d772eda33cc8"
+    },
+    {
+      "name": "ability_unlock_desc",
+      "rows": 80,
+      "sha256": "123410630f4cebebdfaa37b01e2039cbef0ff6b4c7471cc677b0dfdeb26edef2"
+    },
+    {
+      "name": "achievement_desc",
+      "rows": 255,
+      "sha256": "2b277d2be9edfe0880180a8eb929a7d468859d4fdff162cc6e1b47df10fba68b"
+    },
+    {
+      "name": "alert_desc",
+      "rows": 11,
+      "sha256": "1d9353274ab471d47107e35cc58bb029783862d8d4cbfc6a8ce85f0df4a2ef70"
+    },
+    {
+      "name": "biome_desc",
+      "rows": 19,
+      "sha256": "0bf809bb8211d5fb6b6e62b006659a25688764dab17712941dab040642e96d3e"
+    },
+    {
+      "name": "buff_desc",
+      "rows": 393,
+      "sha256": "0c9f20befcbb65f5fad90bae83462ce05bd3f47d0b5f0eec651436965e8f2746"
+    },
+    {
+      "name": "buff_type_desc",
+      "rows": 107,
+      "sha256": "a8e1b6e2802db47c3ef873df8a591cb2a64a923641fe27514eb413e6089b149c"
+    },
+    {
+      "name": "building_buff_desc",
+      "rows": 24,
+      "sha256": "4665cf24ed02ab5296a9cd7d979f1d7ea41de847cdbede7c19193445b1750231"
+    },
+    {
+      "name": "building_claim_desc",
+      "rows": 82,
+      "sha256": "9aa018001b392c00296f7f03bb59fc49eb051c1a62fe7140bb163be7c34a9827"
+    },
+    {
+      "name": "building_desc",
+      "rows": 1167,
+      "sha256": "716a4de25d7ec97dbb6ca0dd420f906772c8b73ce809747a413808a3793348e3"
+    },
+    {
+      "name": "building_function_type_mapping_desc",
+      "rows": 64,
+      "sha256": "42b2e1dc1d908ea955a4504cd4e8d7e4ab107b51097282c6a0eb66f95cd5181a"
+    },
+    {
+      "name": "building_map_icon_desc",
+      "rows": 30,
+      "sha256": "fc8ba52298b50fcd3cd25769dbb303d5f413386605e3b0710e896fc7886d9586"
+    },
+    {
+      "name": "building_portal_desc",
+      "rows": 113,
+      "sha256": "06eb857abedb351a74b7fb788cc39c0e7ce72c7d1d6eb5b10a204f6b7cf898da"
+    },
+    {
+      "name": "building_repairs_desc",
+      "rows": 64,
+      "sha256": "2311091de0ede0ec8fffaff4fdd1a3248cd2ff4baa200da8b13b02b48aef5d37"
+    },
+    {
+      "name": "building_spawn_desc",
+      "rows": 2032,
+      "sha256": "258f818b6d3c02c92e24d39e1adb37f8abcb1e6d0b99fcc7224dffc20e9894b7"
+    },
+    {
+      "name": "building_type_desc",
+      "rows": 76,
+      "sha256": "909d7a7c3f27c5c2b5cec17a15891db3a0b11431687bc1ee113e689835bf990e"
+    },
+    {
+      "name": "cargo_desc",
+      "rows": 689,
+      "sha256": "be00ca91a1aeaa3b5dd46b15424a47bd8cf3c9193dbe8bd46a9028d7a1813947"
+    },
+    {
+      "name": "character_stat_desc",
+      "rows": 86,
+      "sha256": "162a97ae00abfbba1ee0bfabe16ba950403bf2a94e961f617cbf13677add8b46"
+    },
+    {
+      "name": "chest_rarity_desc",
+      "rows": 16,
+      "sha256": "a812d848fef256dfbcbbfca51122d15ddbbb7d9a9e27102c0a70803f137ac6fc"
+    },
+    {
+      "name": "claim_tech_desc",
+      "rows": 167,
+      "sha256": "b28a6c80de27cc576b90b5088307018994555c3982d1367bfbbca74f93dcd8c0"
+    },
+    {
+      "name": "claim_tile_cost",
+      "rows": 10,
+      "sha256": "5cdb89ec17133a0bdca5fadfeef4aff270fc455935e98e5cef237498d211a8be"
+    },
+    {
+      "name": "climb_requirement_desc",
+      "rows": 18,
+      "sha256": "b5e2e8c1c77c66f09f350713dc2bba4eb387ebfbf9e02dd14e809d0713c12565"
+    },
+    {
+      "name": "clothing_desc",
+      "rows": 353,
+      "sha256": "db71fe40603a043b4cb358394125765c790e0f48e357269ac1b3864b23889849"
+    },
+    {
+      "name": "collectible_desc",
+      "rows": 2749,
+      "sha256": "fcd46c8af2a301ced0ac1aeb660ffd6a88325a51402e014cbabc6f6d8ced6193"
+    },
+    {
+      "name": "combat_action_desc",
+      "rows": 56,
+      "sha256": "474515577de2fd9f723e83c30b660581fb976a5243cd601e4a159887f15fa6c8"
+    },
+    {
+      "name": "combat_action_multi_hit_desc",
+      "rows": 12,
+      "sha256": "44b3a0379bc86f3b26cc79ce2f37fdd99e106f1f2212dfb86eb2b9500613e802"
+    },
+    {
+      "name": "compendium_resource_biomes",
+      "rows": 639,
+      "sha256": "3651c5f496bca1180e49752691ba9876d9db8ee0362922d28a4741dc62fa4769"
+    },
+    {
+      "name": "construction_recipe_desc",
+      "rows": 904,
+      "sha256": "2153aafb46cf3133b970b92e334d77f374fd6e586a1e7810074c052fcd9617af"
+    },
+    {
+      "name": "contribution_loot_desc",
+      "rows": 47,
+      "sha256": "92b8c446eb5f053abc458498473f35db1c57ca3938b3be418862ebc85385a046"
+    },
+    {
+      "name": "crafting_recipe_desc",
+      "rows": 7943,
+      "sha256": "720718c119972a14ca7863ece84410738523988f1eec3b459bf38418c2c0f7a7"
+    },
+    {
+      "name": "deconstruction_recipe_desc",
+      "rows": 788,
+      "sha256": "62f49f9e549db648f0a480404028dd05b69e39512be0de363a4a2f67adf5e841"
+    },
+    {
+      "name": "deployable_appearance_override_desc",
+      "rows": 30,
+      "sha256": "c9ddcf305df96f9983206fc9c5b3131920d933d8998cc1fceaf57b9c37c386b0"
+    },
+    {
+      "name": "deployable_desc",
+      "rows": 40,
+      "sha256": "9e3fffd316a30931022b67f079c7cf374457457c8759627180c59738934b4082"
+    },
+    {
+      "name": "distant_visible_entity_desc",
+      "rows": 11,
+      "sha256": "0f177149e03512caab65037be8f185373e374c3c560dd9bdc79ddfec5865eb9e"
+    },
+    {
+      "name": "elevator_desc",
+      "rows": 1,
+      "sha256": "bec1fd39fcc25994af0b9d149efad02269e002bc9c98004c5aa6ef7f8c7acd14"
+    },
+    {
+      "name": "emote_desc",
+      "rows": 71,
+      "sha256": "e32d742812a9b2a2c5d4b0c3d5edd0508787d8dec5dedee65fd106712f5ec799"
+    },
+    {
+      "name": "empire_color_desc",
+      "rows": 60,
+      "sha256": "e81c91d2a1d77cd5b799b6a4017557d69154213fcec505c31184a528a6b89f3c"
+    },
+    {
+      "name": "empire_icon_desc",
+      "rows": 140,
+      "sha256": "8cdadc0d9ccb6d06993951a677b77508f553c44d2e9642f4da510105222f868b"
+    },
+    {
+      "name": "empire_notification_desc",
+      "rows": 14,
+      "sha256": "d784467c5019959997dc1338f785145c63f305114264e25256d8e58e92bc87b7"
+    },
+    {
+      "name": "empire_rank_desc",
+      "rows": 10,
+      "sha256": "44c1cdfda0a2e11b4f4c6c6ce7225b8cdebd66800157ea94ec8daaad239bb2b8"
+    },
+    {
+      "name": "empire_supplies_desc",
+      "rows": 1,
+      "sha256": "249c93070337c56270f3603e4c6bbaa6e376dd5513a256ca4909f33392a26cc8"
+    },
+    {
+      "name": "empire_territory_desc",
+      "rows": 11,
+      "sha256": "485797253fd5fab6b1234aa6c183398a87df21beeb325b1d497fae1a658e1d30"
+    },
+    {
+      "name": "enemy_ai_params_desc",
+      "rows": 141,
+      "sha256": "3be7ed45d89db5b3c244a99c3a562d86cc943b317b4379c1b644c3c751d99cc8"
+    },
+    {
+      "name": "enemy_desc",
+      "rows": 60,
+      "sha256": "99d6d6f621dc753ace058212a85007559d76ed32350365431b8acf44f076697f"
+    },
+    {
+      "name": "enemy_scaling_desc",
+      "rows": 767,
+      "sha256": "d556a14026635e8b5bce4c557ae3356a4d198257bab8075538c6611135fe28aa"
+    },
+    {
+      "name": "environment_debuff_desc",
+      "rows": 2,
+      "sha256": "a3e7cc1dc127535b8063f5f3877e3fc53fc13310046921481ba8cb2656d1c9aa"
+    },
+    {
+      "name": "equipment_desc",
+      "rows": 2246,
+      "sha256": "7bd7d60c8b738c48e0adea5a37aad7ce9d09af575129ed870c2e2acdad2df846"
+    },
+    {
+      "name": "equipment_preset_knowledge_desc",
+      "rows": 5,
+      "sha256": "f1bcdab6aadbfeb4d6cd664b24effbce3a249a28fd2558b380fb3a68d1fbdb0c"
+    },
+    {
+      "name": "extraction_recipe_desc",
+      "rows": 816,
+      "sha256": "96a2792783f7a81dae871e0d89dcfc0b89789df928664d8dbbc1f1f5a51fb9c2"
+    },
+    {
+      "name": "floating_platform_desc",
+      "rows": 8,
+      "sha256": "99765a0684e12a394fb0f287e0019847e765a75ce8dc480013db30020517ff7e"
+    },
+    {
+      "name": "food_desc",
+      "rows": 414,
+      "sha256": "90f5d60d1e26daff09bcaa3a15256510945bfdc7ac4f72b1019c8e27beafd774"
+    },
+    {
+      "name": "furniture_emote_desc",
+      "rows": 1,
+      "sha256": "1849a3e77265762eb67af2a2b3edf21b8a6c7da11a811d8da06e03861b22f123"
+    },
+    {
+      "name": "gate_desc",
+      "rows": 19,
+      "sha256": "f05a9c8a0b93daddd5b6ec744a948c3f6e3c575a51f778a146e4b9f2e819dc23"
+    },
+    {
+      "name": "hexite_exchange_entry_desc",
+      "rows": 6,
+      "sha256": "4b22b681b669449fa7bb44462bfb2905f0713a776accdeccf6d9f36cce4bc587"
+    },
+    {
+      "name": "interior_environment_desc",
+      "rows": 2,
+      "sha256": "55f6baede035313c601682ce95311e29defd155342a6639d980bc0a9901afbf8"
+    },
+    {
+      "name": "interior_instance_desc",
+      "rows": 145,
+      "sha256": "bbff373d4582b37d80179573acbbf09694d60a826ea32255b0b30e5529cb8996"
+    },
+    {
+      "name": "interior_network_desc",
+      "rows": 94,
+      "sha256": "8e83f952ad6a735e239f37c6aca7c035eef27c522b96bb8b2d36564688b8e007"
+    },
+    {
+      "name": "interior_portal_connections_desc",
+      "rows": 291,
+      "sha256": "46b26a0755e2532aa5be2277b00b73ef6ee0c3914a9a9494ab9e2dcefcec89cb"
+    },
+    {
+      "name": "interior_shape_desc",
+      "rows": 89,
+      "sha256": "605cbb274615dfb6c46047d0986a3cecaece46c444b76e74f6f8d727ac662ca3"
+    },
+    {
+      "name": "interior_spawn_desc",
+      "rows": 1984,
+      "sha256": "4257baa0b345eec36dd270812f064c6a21f83d91ef3c5ede04b3e8aa9c262b9b"
+    },
+    {
+      "name": "interior_spawn_destroy_trigger_desc",
+      "rows": 12,
+      "sha256": "bfc9a4bf2cb147d2567a6dd17b06926b439cc14f1d19009daedd89a116d32632"
+    },
+    {
+      "name": "interior_spawn_random_group_desc",
+      "rows": 21,
+      "sha256": "a83e5666a23455bf943081ff4ef7a83a8f1a275221646aa6a8e28d2736ed5d69"
+    },
+    {
+      "name": "item_conversion_recipe_desc",
+      "rows": 3343,
+      "sha256": "6266aa6878d346d01277e7b21f04ba2106089bf640098d49b6afb886c8772c08"
+    },
+    {
+      "name": "item_desc",
+      "rows": 8740,
+      "sha256": "59e563c39653f36b30c0ef40693f9a9242e2d5d9b05dd400f85c51b366156bed"
+    },
+    {
+      "name": "item_list_desc",
+      "rows": 2560,
+      "sha256": "1b2ae8c28a0668b01bc642791d9eba48d56637aa34cdc466687df7d582020918"
+    },
+    {
+      "name": "knowledge_scroll_desc",
+      "rows": 442,
+      "sha256": "f361bb6acf0d666c8c1cb241da73a173d53c77dddf9821d1ba80b0ce14faa3c1"
+    },
+    {
+      "name": "knowledge_scroll_type_desc",
+      "rows": 2,
+      "sha256": "d71eb2f827de25b5245c06f8e47e9a951b9293aafa9a9d7235c132beeebc3c14"
+    },
+    {
+      "name": "knowledge_stat_modifier_desc",
+      "rows": 1507,
+      "sha256": "cf59f23358dab77d0f4cafbd6120230afefed0482ea36b3f43c444950a65a19a"
+    },
+    {
+      "name": "loot_chest_desc",
+      "rows": 22,
+      "sha256": "23317448ad28a703923b1a4a08d5996e58074d975200a7aa0a3bec4ae53f4e99"
+    },
+    {
+      "name": "loot_rarity_desc",
+      "rows": 22,
+      "sha256": "6a268233b98b871bf2cf9bf3eb47f18b61b57ad8653cc2508a2ebc1aa31456de"
+    },
+    {
+      "name": "loot_table_desc",
+      "rows": 103,
+      "sha256": "cd23b8eded016bfbe029208c8e75d8a65b18f5da59a3bda1d5b8f0ebe3fb5e06"
+    },
+    {
+      "name": "npc_desc",
+      "rows": 7,
+      "sha256": "2db308b89a723b45d4dc4f838c5600678cd5aebabec1077abbdc76c6befbefa4"
+    },
+    {
+      "name": "onboarding_reward_desc",
+      "rows": 9,
+      "sha256": "6caff82dc7b5a9e416f7aed1cc2dbc5d5114f381fc5f54c75c64fe0075bdf16b"
+    },
+    {
+      "name": "parameters_desc",
+      "rows": 1,
+      "sha256": "b9b983463fe3497573667e48c8121dc5a4a2ce0be7e033d2e4475ec54b8c3516"
+    },
+    {
+      "name": "pathfinding_desc",
+      "rows": 41,
+      "sha256": "52f471ac4586c14137b8dd14580945cdb54361c90bf440ae9959892c77a80082"
+    },
+    {
+      "name": "paving_tile_desc",
+      "rows": 120,
+      "sha256": "bb6bffa7630868604333bfe9396d48872c16c107862e6bff83bf9efc19dd5e7d"
+    },
+    {
+      "name": "pillar_shaping_desc",
+      "rows": 11,
+      "sha256": "c1c155c68d3c21cd987374ae88c2610e8eadefd0a8ba272fd883bb9b6400fb7e"
+    },
+    {
+      "name": "placeable_desc",
+      "rows": 637,
+      "sha256": "07205a7ed3a3dce49c68e9c85e8224ef94eacdc1719628b44554aacd5781396d"
+    },
+    {
+      "name": "placeable_group_desc",
+      "rows": 18,
+      "sha256": "735da2a8181a7de145a0a11b4b88c016ba245e745c5b19160abf44fc5fd9e283"
+    },
+    {
+      "name": "placeable_growth_desc",
+      "rows": 398,
+      "sha256": "c5a8628db656fcbef197a65ced7e148b494ef8af8d654f21afef05ae0ce401ed"
+    },
+    {
+      "name": "placeable_interaction_desc",
+      "rows": 539,
+      "sha256": "a734724dc8f5d5c858d6f7ab0d31c9619fdac667f4ac4a06578eba408a756029"
+    },
+    {
+      "name": "placeable_placement_desc",
+      "rows": 126,
+      "sha256": "2b91b465f5baa873140a29bf49ceb9824951010e0f41d6b28864e3b68b028295"
+    },
+    {
+      "name": "player_action_desc",
+      "rows": 2,
+      "sha256": "5a16f6102a16d8a5b7e4b99b4c68adb455513a33976e798f09db432ba2a6371b"
+    },
+    {
+      "name": "player_housing_desc",
+      "rows": 7,
+      "sha256": "1f1e4d235f33e78730c82d94bf2780fbcf0500cd2607eeb06a62841efadbc9be"
+    },
+    {
+      "name": "premium_item_desc",
+      "rows": 246,
+      "sha256": "47d2c30758bf2b6fcf1e07e36f683f2c3dc8a9de326a7d8f9fe95fea4d1092d3"
+    },
+    {
+      "name": "premium_service_desc",
+      "rows": 1,
+      "sha256": "755ae8dfc3f46989563759ea74b6dfea41102e79aae7c936ac0917427b94cb68"
+    },
+    {
+      "name": "prospecting_desc",
+      "rows": 73,
+      "sha256": "88f769535ad734899f347a61feb284accdbcad3e012d8d60a1ef776bbcefac9a"
+    },
+    {
+      "name": "quest_chain_desc",
+      "rows": 144,
+      "sha256": "e9430b931803f3af71985cb3d08327f82c7f9723e5f65448a654d05c6974c19c"
+    },
+    {
+      "name": "quest_drop_desc",
+      "rows": 25,
+      "sha256": "ee0dcc0451df3e078aafd133239626a38d34ac0f5bffe0209817ab24534b13ea"
+    },
+    {
+      "name": "quest_stage_desc",
+      "rows": 833,
+      "sha256": "dbdf10b11f999b131d1fe940726f6f9e546a6c9b54cfc6e19f939c871df7dee9"
+    },
+    {
+      "name": "reserved_name_desc",
+      "rows": 0,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "name": "resource_clump_desc",
+      "rows": 819,
+      "sha256": "7f008b2f4e4c13983f9e2efc16cb8dfe433ee324234d48d2c845a3c222de8fe8"
+    },
+    {
+      "name": "resource_desc",
+      "rows": 924,
+      "sha256": "1f8d8e75a1e2bc829d6c7021175eefbdc5c7515d2a97297cf1625c0f2bdef5ad"
+    },
+    {
+      "name": "resource_growth_recipe_desc",
+      "rows": 248,
+      "sha256": "47d8b7ed60136185264408d6d6dd3a65267d4863b5be030de44840ca799f5e8d"
+    },
+    {
+      "name": "resource_placement_recipe_desc",
+      "rows": 8,
+      "sha256": "88a0c8a321a61e2e0e56be9607129baeddacf0ffb9fbfd711019f87d2bbf96fb"
+    },
+    {
+      "name": "secondary_knowledge_desc",
+      "rows": 1942,
+      "sha256": "a2b20ad0175d142f8fba99c8e9854c3353a74995d42a6b115123b3cb16880a89"
+    },
+    {
+      "name": "skill_desc",
+      "rows": 20,
+      "sha256": "0a3a99c2c9752709c34958d65a42c6df0e0da2a6f96e9f1957c65908b0f109da"
+    },
+    {
+      "name": "skill_level_knowledge_desc",
+      "rows": 1428,
+      "sha256": "3b674b068231428176ca6544495c4be84d4acc02bafcc083ac33f1f881d57fa3"
+    },
+    {
+      "name": "stage_rewards_desc",
+      "rows": 43,
+      "sha256": "e44b198f48e38208131132410d3e990b2fe7bd3acf7ac0f4c77c1354395992ed"
+    },
+    {
+      "name": "targeting_matrix_desc",
+      "rows": 8,
+      "sha256": "1c6de74630a898ea9788dc390d6427300f230086f6e20aee40d4b50e2db876e3"
+    },
+    {
+      "name": "teleport_item_desc",
+      "rows": 1,
+      "sha256": "c9d7a447c185d939074fde699d19617311e9e35fea590e6e32ab38b3312e9ae9"
+    },
+    {
+      "name": "terraform_recipe_desc",
+      "rows": 46,
+      "sha256": "a16e4856cd9ce2a38cc451ef2061ff4e9ff36d8ed8cd71bb4825bc963c691a73"
+    },
+    {
+      "name": "tool_desc",
+      "rows": 595,
+      "sha256": "105e9ac3b439cfa34103c0b792ec067cd091987dd37eb76d6d96339103aa9758"
+    },
+    {
+      "name": "tool_type_desc",
+      "rows": 16,
+      "sha256": "afcdc1a7525dc0eacfaa2ec77bd837a3e4905cd9769126ab14df390f91bd164d"
+    },
+    {
+      "name": "traveler_task_desc",
+      "rows": 321,
+      "sha256": "32a1e13cbedf01b5c937e7ff0e42a03ea95550cfe999fa4f87ad6384b7c3ea5f"
+    },
+    {
+      "name": "traveler_task_knowledge_requirement_desc",
+      "rows": 313,
+      "sha256": "9c61e291d924b537062607619ca4bf6a5980dc37bfe488c1300e2f8f2fc3c920"
+    },
+    {
+      "name": "traveler_trade_order_desc",
+      "rows": 233,
+      "sha256": "beee3a89b3f5e4495a7e790af3c5714137f357333a73bee7ed54bc9dca33eaa6"
+    },
+    {
+      "name": "wall_desc",
+      "rows": 26,
+      "sha256": "48cf98f39ee489b9bec0529453a352e618fea551213b5771e49e60074f41750d"
+    },
+    {
+      "name": "weapon_desc",
+      "rows": 331,
+      "sha256": "2cf0abdf3927344729cc94c445316cd1a27682cd0667a0b2ca2cacfa9d243bda"
+    },
+    {
+      "name": "weapon_type_desc",
+      "rows": 7,
+      "sha256": "c5c2d33bbf0f10f9e0e408b8fa2936d892e42d13aa0fb30da16b0620f194e821"
+    },
+    {
+      "name": "wind_dbg_desc",
+      "rows": 0,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "name": "wind_params_desc",
+      "rows": 3,
+      "sha256": "0a44d16d2749d6ff807cfdb59c1d532121d5d2f5aea78ebe0f1b2f2d01ab87d7"
+    }
+  ]
+}
