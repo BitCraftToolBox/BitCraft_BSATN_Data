@@ -1,6 +1,6 @@
 {
-  "tag": "2026-12-14",
-  "generatedAt": "2026-12-14T00:35:43.347Z",
+  "tag": "2026-12-16",
+  "generatedAt": "2026-12-16T14:11:18.216Z",
   "tables": [
     {
       "name": "ability_custom_desc",
@@ -110,7 +110,7 @@
     {
       "name": "climb_requirement_desc",
       "rows": 18,
-      "sha256": "b5e2e8c1c77c66f09f350713dc2bba4eb387ebfbf9e02dd14e809d0713c12565"
+      "sha256": "edf872c88abb84d56dd679e4ade61d0af1e582c60d92cca5b8591bf30d29973a"
     },
     {
       "name": "clothing_desc",
@@ -119,8 +119,8 @@
     },
     {
       "name": "collectible_desc",
-      "rows": 2749,
-      "sha256": "fcd46c8af2a301ced0ac1aeb660ffd6a88325a51402e014cbabc6f6d8ced6193"
+      "rows": 2750,
+      "sha256": "23cb823ded781ccdf4b5d7128bf6a246c0c8aa6372d0d71a3504ba3ca34880df"
     },
     {
       "name": "combat_action_desc",
@@ -154,8 +154,8 @@
     },
     {
       "name": "deconstruction_recipe_desc",
-      "rows": 788,
-      "sha256": "62f49f9e549db648f0a480404028dd05b69e39512be0de363a4a2f67adf5e841"
+      "rows": 789,
+      "sha256": "cc05e0dee8dfcbfc15de0ec20e210afe4c2d3af45a5db57d83ae656ed1feb789"
     },
     {
       "name": "deployable_appearance_override_desc",
@@ -179,8 +179,8 @@
     },
     {
       "name": "emote_desc",
-      "rows": 71,
-      "sha256": "e32d742812a9b2a2c5d4b0c3d5edd0508787d8dec5dedee65fd106712f5ec799"
+      "rows": 72,
+      "sha256": "c79f2e3f9a36a64bef7732d83e2bf1441bce79861c1a8d7798da22b1e65bae9d"
     },
     {
       "name": "empire_color_desc",
@@ -245,7 +245,7 @@
     {
       "name": "extraction_recipe_desc",
       "rows": 816,
-      "sha256": "96a2792783f7a81dae871e0d89dcfc0b89789df928664d8dbbc1f1f5a51fb9c2"
+      "sha256": "ccede65e3702b56852103dca948e045bfd462346fe42e5c3447dd6cdc14df33a"
     },
     {
       "name": "floating_platform_desc",
@@ -254,8 +254,8 @@
     },
     {
       "name": "food_desc",
-      "rows": 414,
-      "sha256": "90f5d60d1e26daff09bcaa3a15256510945bfdc7ac4f72b1019c8e27beafd774"
+      "rows": 415,
+      "sha256": "7acb7477a7eb56d088b62058fd8c69b76b6b27bcd69d55c6a3180de4e36fa6ec"
     },
     {
       "name": "furniture_emote_desc",
@@ -314,13 +314,13 @@
     },
     {
       "name": "item_conversion_recipe_desc",
-      "rows": 3343,
-      "sha256": "6266aa6878d346d01277e7b21f04ba2106089bf640098d49b6afb886c8772c08"
+      "rows": 3344,
+      "sha256": "59da85710aa80813f7b3211032d0ca029bf390634e40c051f5ee0808ac6e9b28"
     },
     {
       "name": "item_desc",
-      "rows": 8740,
-      "sha256": "59e563c39653f36b30c0ef40693f9a9242e2d5d9b05dd400f85c51b366156bed"
+      "rows": 8743,
+      "sha256": "f3cc177db9aa6def1e7a0cf574cd2edc97e0b3c447ba86ad4082c8a5271bb7fd"
     },
     {
       "name": "item_list_desc",
@@ -389,8 +389,8 @@
     },
     {
       "name": "placeable_desc",
-      "rows": 637,
-      "sha256": "07205a7ed3a3dce49c68e9c85e8224ef94eacdc1719628b44554aacd5781396d"
+      "rows": 638,
+      "sha256": "6baaecc5c1e9b8b92c11707b35dd56815f68156497ed2041e867df954e681bc3"
     },
     {
       "name": "placeable_group_desc",
@@ -399,8 +399,8 @@
     },
     {
       "name": "placeable_growth_desc",
-      "rows": 398,
-      "sha256": "c5a8628db656fcbef197a65ced7e148b494ef8af8d654f21afef05ae0ce401ed"
+      "rows": 399,
+      "sha256": "98e0abb713c2d0c2f6b27c514104421b11cb128af6a99460c5fa6e9a9bfaa96e"
     },
     {
       "name": "placeable_interaction_desc",
@@ -409,8 +409,8 @@
     },
     {
       "name": "placeable_placement_desc",
-      "rows": 126,
-      "sha256": "2b91b465f5baa873140a29bf49ceb9824951010e0f41d6b28864e3b68b028295"
+      "rows": 127,
+      "sha256": "5f55b05987cf96daf416303430a2772fc4a1b7b06e37b630603606635742b8f3"
     },
     {
       "name": "player_action_desc",
@@ -465,12 +465,12 @@
     {
       "name": "resource_desc",
       "rows": 924,
-      "sha256": "1f8d8e75a1e2bc829d6c7021175eefbdc5c7515d2a97297cf1625c0f2bdef5ad"
+      "sha256": "4c6d11c46d7649ab2d75fa1e51b6040de8fc08a925b3a7a066e91e05c6b3dc72"
     },
     {
       "name": "resource_growth_recipe_desc",
-      "rows": 248,
-      "sha256": "47d8b7ed60136185264408d6d6dd3a65267d4863b5be030de44840ca799f5e8d"
+      "rows": 247,
+      "sha256": "fbfad85a9ab5eebaca6373bc8062b606c0eee99d9698446143380c02d4a4098c"
     },
     {
       "name": "resource_placement_recipe_desc",
@@ -534,8 +534,8 @@
     },
     {
       "name": "traveler_trade_order_desc",
-      "rows": 233,
-      "sha256": "beee3a89b3f5e4495a7e790af3c5714137f357333a73bee7ed54bc9dca33eaa6"
+      "rows": 234,
+      "sha256": "95875ff27a9c4130164a2f1668df557cc1e82c4d911872a444580ffb45d89828"
     },
     {
       "name": "wall_desc",
