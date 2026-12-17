@@ -1,6 +1,6 @@
 {
-  "tag": "2026-12-16",
-  "generatedAt": "2026-12-16T14:11:18.216Z",
+  "tag": "2026-12-17",
+  "generatedAt": "2026-12-17T18:03:49.037Z",
   "tables": [
     {
       "name": "ability_custom_desc",
@@ -110,7 +110,7 @@
     {
       "name": "climb_requirement_desc",
       "rows": 18,
-      "sha256": "edf872c88abb84d56dd679e4ade61d0af1e582c60d92cca5b8591bf30d29973a"
+      "sha256": "78e41a6661acf642a6d8b7bfd67cd84aacaa082ea75b1b3787d7e07f0c2a0a63"
     },
     {
       "name": "clothing_desc",
@@ -469,8 +469,8 @@
     },
     {
       "name": "resource_growth_recipe_desc",
-      "rows": 247,
-      "sha256": "fbfad85a9ab5eebaca6373bc8062b606c0eee99d9698446143380c02d4a4098c"
+      "rows": 246,
+      "sha256": "7e691e5aac9a6b100d3391db412505a2b78255dbd43e8e1c7d13ea2b917034e0"
     },
     {
       "name": "resource_placement_recipe_desc",
